@@ -1,1 +1,1 @@
-This is the modified text. Wain Branch
+This is the modified text. The conflict is resolved.
